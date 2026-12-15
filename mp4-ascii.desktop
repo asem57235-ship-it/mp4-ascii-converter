@@ -1,0 +1,20 @@
+[Desktop Entry]
+Categories=AudioVideo;Video;Graphics;
+Comment[tr_TR]=MP4 videoları ve fotoğrafları ASCII sanata dönüştürün (sürgülü görünüm)
+Comment=MP4 videoları ve fotoğrafları ASCII sanata dönüştürün (sürgülü görünüm)
+Comment[en]=Convert MP4 videos and photos into ASCII art (curtain view)
+Exec=/home/yigitd/İndirilenler/mp4-ascii-converter/mp4-ascii --gui %f
+GenericName[tr_TR]=
+GenericName=
+Icon=/home/yigitd/İndirilenler/mp4-ascii-converter/icon.png
+MimeType=video/webm;video/quicktime;video/mp4;video/matroska;image/webp;image/png;image/jpeg;image/bmp;
+Name[tr_TR]=MP4 & Fotoğraf → ASCII Dönüştürücü
+Name=MP4 & Fotoğraf → ASCII Dönüştürücü
+Name[en]=MP4 & Photo → ASCII Converter
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
