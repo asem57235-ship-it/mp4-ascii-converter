@@ -33,7 +33,9 @@ High-speed MP4 → ASCII video converter and terminal player for Linux, powered 
 <img width="1920" height="1080" alt="screenshot_2026-12-15_23-40-10" src="https://github.com/user-attachments/assets/00ed213f-d456-4a29-bfca-0832f70f89b9" />
 
 ## Usage
-
+```bash
+pip install pillow numpy PySide6
+```
 ### Graphical User Interface (GUI)
 ```bash
 ./mp4-ascii
@@ -93,7 +95,9 @@ Linux için **FFmpeg + NumPy + Pillow + PySide6** tabanlı yüksek hızlı MP4 �
 <img width="1920" height="1080" alt="screenshot_2026-12-15_23-40-10" src="https://github.com/user-attachments/assets/00ed213f-d456-4a29-bfca-0832f70f89b9" />
 
 ## Kullanım
-
+```bash
+pip install pillow numpy PySide6
+```
 ### Masaüstü Arayüzü (GUI)
 ```
 ./mp4-ascii
